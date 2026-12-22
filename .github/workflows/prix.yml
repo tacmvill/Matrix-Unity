@@ -1,0 +1,39 @@
+name: Prix des composants
+
+on:
+  schedule:
+    - cron: "17 * * * *" # toutes les heures
+  workflow_dispatch: # bouton « Run workflow » dans l'onglet Actions
+  push:
+    branches: [main]
+    paths:
+      - "hardware/fabrication/*_BOM_JLCPCB.csv"
+      - "prix/relever_prix.py"
+      - ".github/workflows/prix.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prix
+  cancel-in-progress: true
+
+jobs:
+  relever:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relever les prix chez JLCPCB
+        run: |
+          git fetch --depth 1 origin prix && git show FETCH_HEAD:prix.json > ancien.json || true
+          mkdir sortie
+          python3 prix/relever_prix.py sortie/prix.json ancien.json
+      # Les prix vont sur une branche à part, réécrite à chaque fois, pour ne pas encombrer l'historique de main
+      - name: Enregistrer sur la branche prix
+        run: |
+          cd sortie
+          git init -q -b prix
+          git add prix.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Prix du $(date -u '+%d/%m/%Y %H:%M') UTC"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" prix
