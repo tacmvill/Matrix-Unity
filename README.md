@@ -70,6 +70,7 @@ flowchart LR
 - [Projet KiCad 9](hardware/kicad/) (modèles 3D inclus)
 - [Fichiers de fabrication JLCPCB](hardware/fabrication/) : Gerbers, BOM, placement
 - [Guide de commande et brochage](hardware/README.md)
+- [**Prix, MOQ et stock des composants**](https://tacmvill.github.io/Matrix-Unity/prix/), relevés toutes les heures chez JLCPCB
 
 ## Le boîtier
 
@@ -111,6 +112,7 @@ enclosure/    pièces à imprimer en 3D
 firmware/     brochage de l'ESP32 (code à venir)
 simulation/   modèle 3D interactif (page web)
 media/        film de présentation
+prix/         prix des composants, relevés automatiquement
 docs/         guide d'assemblage et images
 BOM.md        liste d'achats, liens et prix
 LICENSE       conditions de réutilisation

@@ -7,8 +7,8 @@ Prix relevés en décembre 2026, en euros. « Payé » comprend la livraison et 
 | Photo | Pièce | Référence à choisir | Utilisé | Acheté | Prix article | Payé | Lien |
 |:---:|---|---|:---:|:---:|---:|---:|:---:|
 | <img src="docs/images/parts/roulement_6808.png" width="90"> | **Roulement 6808‑2RS** : rotation de l'écran | 40 × 52 × 7 mm | 1 | 1 | 4,99 | 10,99 | [Voir](https://www.aliexpress.com/item/1005008734457605.html) |
-| <img src="docs/images/parts/doigt_indexage_m6.png" width="90"> | **Doigt d'indexage M6** : verrou de rotation | SS‑M6, inox, autobloquant, pointe Ø 4 mm | 1 | 1 | 1,69 | 12,54 | à ajouter |
-| <img src="docs/images/parts/molette_m6.png" width="90"> | **Molette étoile M6 × 30** : serrage de l'inclinaison | Tête Ø 31 mm | 1 | 5 | 3,53 | 3,54 | [Voir](https://www.aliexpress.com/item/1005010338432274.html) |
+| <img src="docs/images/parts/doigt_indexage_m6.png" width="90"> | **Doigt d'indexage M6** : verrou de rotation | SS‑M6, inox, autobloquant, pointe Ø 4 mm | 1 | 1 | 1,69 | 12,54 | [Voir](https://www.aliexpress.com/item/1005012380476766.html) |
+| <img src="docs/images/parts/molette_m6.png" width="90"> | **Molette étoile M6 × 30** : serrage de l'inclinaison | Tête Ø 31 mm | 1 | 5 | 3,53 | 3,54 | [Voir](https://www.aliexpress.com/item/1005010338432274.html) ou [équivalent](https://www.aliexpress.com/item/1005008100323451.html) (M6, tête 32 mm) |
 | <img src="docs/images/parts/insert_quart_20.png" width="90"> | **Insert laiton 1/4"‑20** : fixation du trépied | Borgne, Ø 8 mm, longueur 8 mm | 1 | 20 | 5,39 | 8,39 | [Voir](https://www.aliexpress.com/item/1005012078346567.html) |
 | <img src="docs/images/parts/trepied.png" width="90"> | **Mini trépied télescopique** | 33 cm, vis 1/4" | 1 | 1 | 6,29 | 12,29 | [Voir](https://www.aliexpress.com/item/1005008547845709.html) |
 | <img src="docs/images/parts/vis_m3x14.png" width="90"> | **Vis M3 × 14** : capot sur la matrice | Tête cylindrique 6 pans creux | 4 | 50 | 3,88 | 3,90 | [Voir](https://www.aliexpress.com/item/1005005565916556.html) |
@@ -42,12 +42,14 @@ En option, la carte a deux connecteurs prévus :
 | Photo | Élément | Fournisseur | Détail | Prix |
 |:---:|---|---|---|---:|
 | <img src="docs/images/parts/matrice_hub75.png" width="110"> | **Matrice LED HUB75 P2.5**, 128 × 64, 320 × 160 mm | AliExpress, [voir](https://www.aliexpress.com/item/32835581013.html) | Article 40,79, livraison et frais compris : | 43,79 |
-| | **PCB PIXELCORE S3** et composants | JLCPCB | [BOM JLCPCB](hardware/fabrication/PIXELCORE_S3_REV1.0_BOM_JLCPCB.csv) : 62 références, 124 composants | à compléter |
+| | **PCB PIXELCORE S3** et composants | JLCPCB | [BOM JLCPCB](hardware/fabrication/PIXELCORE_S3_REV1.0_BOM_JLCPCB.csv) : 124 composants par carte. [**Prix, MOQ et stock à jour**](https://tacmvill.github.io/Matrix-Unity/prix/) | ≈ 387 les 5 cartes |
 | | **9 pièces en MJF PA12 noir** | JLC3DP | [Fichiers STL](enclosure/stl/), devis pour environ 1 kg | 103,00 |
 
 Le châssis arrière de la matrice change selon les lots. Avant d'imprimer le boîtier, vérifier que les 12 inserts M3 et les connecteurs de la sienne sont au même endroit que sur les STL.
 
 **Total connu : 243,33 €** (mécanique et outils 96,54, matrice 43,79, impression 103,00), sans le PCB assemblé ni les pièces du § 2.
+
+**PCB assemblé, estimation du 22 décembre 2026 pour 5 cartes** : composants 180 €, PCB nus 35 €, assemblage deux faces 172 €, soit environ 77 € par carte, hors TVA et livraison.
 
 ## 4. Visserie réellement utilisée
 

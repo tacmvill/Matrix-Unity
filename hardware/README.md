@@ -17,7 +17,8 @@ Contrôleur de matrice LED HUB75 : 4 couches, 100,5 × 67 mm, épaisseur 1,6 mm.
 1. Envoyer `PIXELCORE_S3_REV1.0_gerbers.zip`. Choisir **4 couches, 1,6 mm**.
 2. Activer l'assemblage (PCBA) sur les **deux faces**.
 3. Envoyer `PIXELCORE_S3_REV1.0_BOM_JLCPCB.csv` puis `PIXELCORE_S3_REV1.0_CPL_JLCPCB.csv`.
-4. Contrôler l'orientation des composants dans l'aperçu avant de payer.
+4. Vérifier les ruptures de stock sur la [page des prix](https://tacmvill.github.io/Matrix-Unity/prix/).
+5. Contrôler l'orientation des composants dans l'aperçu avant de payer.
 
 **Huit composants sont au dos de la carte** : le micro U2, le condensateur C27 et les résistances R23, R25, R26, R27, R28 et R29. En assemblage sur une seule face, il faut les souder à la main. Le micro U2 est le plus délicat, car ses pastilles sont sous le boîtier.
 
