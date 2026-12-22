@@ -225,7 +225,7 @@
   const ALL = Object.assign({}, APPS, FX);
   /* nouveaux écrans (ui.js) : prioritaires ; un écran dessiné dans l'autre sens est centré à l'échelle */
   if (window.UI) { ['tunnel', 'heart', 'epi', 'clock', 'white'].forEach(k => delete ALL[k]); UI.keys.forEach(k => { const a = UI.apps[k], tm = document.createElement('canvas'); tm.width = a.o === 'p' ? 64 : 128; tm.height = a.o === 'p' ? 128 : 64; const tg = tm.getContext('2d'); ALL[k] = { n: a.n, f(t) { UI.paint(k, t, tg); cls(); if (tm.width === w) c.drawImage(tm, 0, 0); else { const q = Math.min(w / tm.width, h / tm.height); c.drawImage(tm, (w - tm.width * q) / 2, (h - tm.height * q) / 2, tm.width * q, tm.height * q); } } }; }); }
-  const AUTO = window.UI ? { l: ['weather', 'music', 'metro', 'cac', 'foot', 'earth', 'aqua', 'f1', 'world', 'radar', 'ai', 'pc'], p: ['fftv', 'cal', 'f1v'] } : { l: ['clock', 'music', 'metro', 'market', 'ai', 'guitar', 'photos'], p: ['f1', 'clock', 'metro', 'photos', 'ai', 'tab', 'market'] }, DWELL = 12;
+  const AUTO = window.UI ? { l: ['weather', 'music', 'amp', 'metro', 'cac', 'foot', 'earth', 'aqua', 'f1', 'world', 'radar', 'ai', 'pc'], p: ['fftv', 'ampv', 'cal', 'f1v'] } : { l: ['clock', 'music', 'metro', 'market', 'ai', 'guitar', 'photos'], p: ['f1', 'clock', 'metro', 'photos', 'ai', 'tab', 'market'] }, DWELL = 12;
 
   /* ---------- courant : pilotes HUB75 à courant constant → courant ∝ rapport cyclique (valeur corrigée gamma) ---------- */
   const CUR = { idle: 0.45, full: 8.0, gamma: 2.2 };

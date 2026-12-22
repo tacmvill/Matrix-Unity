@@ -21,11 +21,12 @@
 | **Boîtier** | 9 pièces imprimées en PA12 noir (MJF) |
 | **Pied** | Trépied télescopique de 8,5 à 33 cm, inclinaison de 0 à 15°, rotation paysage / portrait |
 
-Ce que l'écran doit afficher : réponses courtes d'un assistant vocal, météo, agenda, scores de sport, musique en cours, égaliseur audio, aquarium. Quand on tourne l'écran, l'accéléromètre permet de passer l'affichage de paysage à portrait.
+Ce que l'écran doit afficher : morceau en cours sur Spotify, spectre audio en direct (FFT), réglages et préréglages de l'ampli de guitare, réponses courtes d'un assistant vocal, météo, agenda, scores de sport, aquarium. Quand on tourne l'écran, l'accéléromètre permet de passer l'affichage de paysage à portrait.
 
 | | |
 |---|---|
 | ![Assistant](docs/images/ecran_assistant.jpg) | ![Basket](docs/images/ecran_basket.jpg) |
+| ![Ampli de guitare](docs/images/ecran_ampli_horizontal.jpg) | ![Ampli de guitare en portrait](docs/images/ecran_ampli_vertical.jpg) |
 | ![Aquarium](docs/images/ecran_aquarium.jpg) | ![Agenda en portrait](docs/images/ecran_agenda_vertical.jpg) |
 
 ## Avancement
