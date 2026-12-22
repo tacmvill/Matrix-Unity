@@ -6,6 +6,8 @@
 
 🎬 [**Voir le film**](media/MATRIX_UNITY_film_1080p.mp4) (53 s, 1080p, avec le son)
 
+🧊 [**Ouvrir la simulation 3D**](https://tacmvill.github.io/Matrix-Unity/simulation/) (dans le navigateur, rien à installer)
+
 > **In short.** Matrix Unity is a 128×64 HUB75 LED display built around a custom ESP32‑S3 board (USB‑C Power Delivery, 5 V / 8 A buck, microphone, IMU), with a 3D‑printed enclosure that tilts and rotates from landscape to portrait. This repository holds the KiCad project, fabrication files, STL files, full bill of materials and an interactive 3D simulation. Designed by Théo‑Alexandre Villand, student at ECE Paris.
 
 ## Le projet
@@ -91,7 +93,9 @@ La tête tourne dans un roulement 6808. Un doigt d'indexage la bloque en paysage
 
 ## Simulation 3D
 
-Le dossier [`simulation`](simulation/) contient le modèle 3D interactif. On peut tourner autour de l'objet, le déplacer, l'éclater, l'incliner, le passer à la verticale et régler la hauteur du pied. Pour l'ouvrir sur son ordinateur :
+**[Ouvrir la simulation en ligne](https://tacmvill.github.io/Matrix-Unity/simulation/)**
+
+Le dossier [`simulation`](simulation/) contient le modèle 3D interactif. On peut tourner autour de l'objet, le déplacer, l'éclater, l'incliner, le passer à la verticale et régler la hauteur du pied. Pour la lancer depuis son ordinateur :
 
 ```bash
 cd simulation
