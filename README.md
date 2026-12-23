@@ -63,9 +63,10 @@ Quand on tourne l'écran, l'accéléromètre permettra à l'affichage de passer 
 | 3 | Boîtier, rotation et pied | Terminé |
 | 4 | Vérification de l'ensemble en 3D : simulation et film | Terminé |
 | 5 | Commande de la carte, des pièces et de l'impression 3D | **Commandé** |
-| 6 | Test de la carte seule, puis [montage](docs/ASSEMBLY.md) | À venir |
-| 7 | [Programme de l'ESP32](firmware/README.md) : LED, Wi‑Fi, affichages | À venir ([brochage prêt](firmware/include/pins.h)) |
-| 8 | Photos et vidéo du vrai objet, corrections pour la révision suivante | À venir |
+| 6 | Mesures sur la vraie matrice : [boîtier corrigé](enclosure/README.md#révision-du-23-décembre-2026) et vis M4 | En cours |
+| 7 | Test de la carte seule, puis [montage](docs/ASSEMBLY.md) | À venir |
+| 8 | [Programme de l'ESP32](firmware/README.md) : LED, Wi‑Fi, affichages | À venir ([brochage prêt](firmware/include/pins.h)) |
+| 9 | Photos et vidéo du vrai objet, corrections pour la révision suivante | À venir |
 
 ## La technique
 
@@ -127,7 +128,7 @@ La tête tourne dans un roulement 6808. Un doigt d'indexage la bloque en paysage
 
 1. Lire la [liste d'achats complète](BOM.md), avec photos, liens et prix.
 2. Commander la carte avec les fichiers de [`hardware/fabrication`](hardware/fabrication/).
-3. Imprimer les 9 pièces de [`enclosure/stl`](enclosure/stl/).
+3. Contrôler les [mesures de sa matrice](enclosure/README.md#avant-dimprimer), puis imprimer les 9 pièces de [`enclosure/stl`](enclosure/stl/).
 4. Suivre le [guide d'assemblage](docs/ASSEMBLY.md).
 
 ## Simulation 3D

@@ -1,6 +1,6 @@
 # Guide d'assemblage
 
-Outils : fer avec pointes pour inserts, clé Allen de 2,5 mm pour les vis M3 à tête cylindrique, petit tournevis pour les vis M2.
+Outils : fer avec pointes pour inserts, clés Allen de 3 mm (vis M4 à tête cylindrique) et de 2,5 mm (vis M3 à tête cylindrique, M4 fraisées), petit tournevis pour les vis M2.
 
 ![Vue éclatée](images/vue_eclatee_arriere.jpg)
 
@@ -24,8 +24,8 @@ Avec le fer chaud, enfoncer les inserts bien droits, puis laisser refroidir :
 
 La matrice est posée face contre une surface propre et souple. Chaque pièce se pose par le dessus.
 
-1. Visser le **support de carte** sur la matrice : 2 vis M3 × 8 à 10.
-2. Poser la **robe** par‑dessus : 4 vis M3 × 8 à 10.
+1. Visser le **support de carte** sur la matrice : 2 vis **M4 × 8 à tête fraisée**. La tête ne doit pas dépasser, la robe passe dessus.
+2. Poser la **robe** par‑dessus : 4 vis **M4 × 10**.
 3. Visser la **carte** sur le support : 4 vis M2 × 5.
 
 ## 3. Brancher
@@ -53,8 +53,8 @@ Pour tourner l'écran : tirer le doigt, tourner de 90°, relâcher. La pointe en
 ## 5. Fermer
 
 1. Poser le **capot** en guidant la prise USB‑C et les boutons.
-2. Mettre 4 vis M3 × 14 vers la matrice et 3 vis M3 × 18 vers le support.
-3. Serrer sans forcer, en croix.
+2. Mettre 4 vis **M4 × 12** vers la matrice et 3 vis M3 × 18 vers le support.
+3. Serrer sans forcer, en croix. Si une vis bloque avant que la pièce soit plaquée, elle est trop longue : ne pas insister.
 
 ## 6. Monter le pied
 

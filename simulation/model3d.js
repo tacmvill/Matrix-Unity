@@ -12,7 +12,7 @@ window.threadGeo = function (d, p, L, o) { o = o || {}; const R = d / 2, r = R -
   const ct = pos.length / 3; pos.push(0, y1, 0); for (let i = 0; i < nT; i++) idx.push(ct, ny * W + i, ny * W + i + 1);
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals(); return g; };
 (function () {
-  const BW = 317, BH = 157, FD = 12.3, PT = 1.6, FLOOR_DX = 0, INS_OD = 5.9, INS_ID = 3.0, BOSS_D = 8.4;
+  const BW = 317, BH = 157, FD = 11.0, PT = 2.9, FLOOR_DX = 0, INS_OD = 5.9, INS_ID = 4.0, BOSS_D = 8.4;
   const tx = x => x - 156.5, ty = y => 76.5 - y;
   const mats = {};
   function M(key, color, rough, metal, extra) {
@@ -498,7 +498,7 @@ window.threadGeo = function (d, p, L, o) { o = o || {}; const R = d / 2, r = R -
   function toG(obj, v) { G.updateMatrixWorld(true); const w = obj.localToWorld(v.clone()); return G.worldToLocal(w); }
   function addCables() {
     L.cables = new THREE.Group(); G.add(L.cables);
-    const s1 = idcSocket(); s1.position.set(tx(D.hub[0][0]), ty(D.hub[0][1]), -FD + 10.0); L.cables.add(s1); L.sockIn = s1;   /* sur l'entrée HUB75 IN */
+    const s1 = idcSocket(); s1.position.set(tx(D.hub[0][0]), ty(D.hub[0][1]), -FD + 11.0); L.cables.add(s1); L.sockIn = s1;   /* sur l'entrée HUB75 IN */
     const p = D.power[0], vh = vhPlug(); vh.position.set(tx(p[0]), ty(p[1]), -FD + 5.0); L.cables.add(vh); L.vh = vh;   /* sur POWER */
     L.ribMat = new THREE.MeshStandardMaterial({ map: ribbonTexture(), roughness: 0.6, side: THREE.DoubleSide });
     L.wireMat = [wireTexture(true), wireTexture(false)].map(t => new THREE.MeshStandardMaterial({ map: t, roughness: 0.42 }));
@@ -827,9 +827,9 @@ window.threadGeo = function (d, p, L, o) { o = o || {}; const R = d / 2, r = R -
     });
     buildExtra();
     sp.screws.forEach(p => { if (L.supExtra && L.supExtra.skip && L.supExtra.skip.some(q => Math.hypot(q[0] - tx(p[0]), q[1] - ty(p[1])) < 1)) return; const g = new THREE.Group(); g.position.set(tx(p[0]), ty(p[1]), t); /* vis M3 tête cylindrique dans les inserts de la matrice */
-      const h = new THREE.Mesh(new THREE.CylinderGeometry(2.7, 2.75, 2.1, 28), panM()); h.rotation.x = Math.PI / 2; h.position.z = -1.2 + 1.05; g.add(h);   /* vis M3 tête cylindrique (kit), dans un lamage de 1,2 mm */
-      { const Ls = 1.2 + 8, sk = new THREE.Mesh(threadGeo(3, 0.5, Ls), panM()); sk.rotation.x = Math.PI / 2; sk.position.z = -Ls / 2; g.add(sk); }   /* tige M3 vers l'insert de la matrice */
-      [0, Math.PI / 2].forEach(r => { const cr = new THREE.Mesh(new THREE.BoxGeometry(3.0, 0.65, 0.5), hexM()); cr.rotation.z = r; cr.position.z = 0.92; g.add(cr); }); g.userData.ex = 'm3'; L.support.add(g); });
+      const h = new THREE.Mesh(new THREE.CylinderGeometry(3.85, 2.0, 1.85, 32), panM()); h.rotation.x = Math.PI / 2; h.position.z = -0.93; g.add(h);   /* vis M4 x 8 tête fraisée, au ras du support */
+      { const sk = new THREE.Mesh(threadGeo(4, 0.7, 6.2), panM()); sk.rotation.x = Math.PI / 2; sk.position.z = -1.8 - 3.1; g.add(sk); }
+      [0, Math.PI / 2].forEach(r => { const cr = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.7, 0.4), hexM()); cr.rotation.z = r; cr.position.z = -0.15; g.add(cr); }); g.userData.ex = 'm3'; L.support.add(g); });
   }
   function visM() { return M('visnoire', 0x16171a, 0.32, 0.55); }
   function hexM() { return M('vishex', 0x030303, 0.95, 0); }
@@ -973,7 +973,7 @@ window.threadGeo = function (d, p, L, o) { o = o || {}; const R = d / 2, r = R -
     },
     focus(P, a, b, d) { rx = a; ry = b; const v = new THREE.Vector3(P[0], P[1], P[2]).applyEuler(new THREE.Euler(a, b, 0, 'YXZ')); pan = [-v.x, -v.y]; dist = d + v.z; draw(); },
     setView(a, b, d, px, py) { rx = a; ry = b; dist = d; pan = [px || 0, py || 0]; draw(); },
-    supportSpec() { return L.supSpec; },
+    supportSpec() { return L.supSpec; }, supportGroup() { return L.support; }, supportMat() { return L.plateMat; },
     plan() { const P = L.plan; if (!P) return null; const a = v => [v.x, v.y, v.z]; return { rib: P.ribPts.map(a), pw: P.pw.map(a), back: P.back.map(a), E: a(P.E) }; },
     coverOpacity(o) { L.coverMat.opacity = o; L.coverMat.transparent = o < 1; L.coverMat.depthWrite = o >= 1; draw(); },
     portrait(on) { animRot(on ? Math.PI / 2 : 0); },

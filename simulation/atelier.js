@@ -369,15 +369,19 @@
   }
   let hitMesh = null, blkMesh = null, selMesh = null, sel = null, placing = null;
   function clearScene() { if (window.FEAUI) FEAUI.off(); const H = Model3D.housingGroup(); pieces.forEach(p => { H.remove(p.obj); p.obj.geometry.dispose(); }); pieces = []; if (hitMesh) { H.remove(hitMesh); hitMesh.geometry.dispose(); hitMesh = null; } }
+  /* pièces M4 définitives (mêmes fichiers que les STL à imprimer), tant que l'atelier n'est pas modifié */
+  const M4H = {"Robe": [0, 67971, 67971, 136038], "Capot carte": [204009, 26964, 230973, 54642], "Support": [285615, 8727, 294342, 17538]}; let M4 = null, m4On = true;
+  async function loadM4() { try { const b = await (await fetch('pieces_m4.bin')).arrayBuffer(); M4 = {}; Object.keys(M4H).forEach(k => { const h = M4H[k]; M4[k] = { numProp: 3, vertProperties: new Float32Array(b, h[0] * 4, h[1]), triVerts: new Uint32Array(b, h[2] * 4, h[3]) }; }); } catch (e) { M4 = null; } }
+  function supM4() { const G = Model3D.supportGroup && Model3D.supportGroup(); if (!G || !M4 || !m4On) return; const mt = Model3D.supportMat(); G.children.filter(o => o.userData.m4).forEach(o => { G.remove(o); o.geometry.dispose(); }); G.traverse(o => { if (o.isMesh && o.material === mt) o.visible = false; }); const o = new THREE.Mesh(meshToGeom(M4.Support), mt); o.userData.m4 = true; G.add(o); }
   async function rebuild() {
     if (!W) { status(wErr ? 'Le moteur 3D de la coque n’a pas pu se charger.' : 'Chargement du moteur 3D…', 'warn'); return; }
     if (busy) { again = true; return; } busy = true;
     try {
       const t0 = performance.now(); const out = geometry(); clearScene();
       const H = Model3D.housingGroup(), mat = Model3D.housingMat();
-      (out || []).forEach((q, i) => { const me = q.m.getMesh(); const g = meshToGeom(me); const o = new THREE.Mesh(g, mat); H.add(o);
+      (out || []).forEach((q, i) => { const me = (m4On && M4 && M4[q.name]) || q.m.getMesh(); const g = meshToGeom(me); const o = new THREE.Mesh(g, mat); H.add(o);
         g.computeBoundingBox(); const bb = g.boundingBox; pieces.push({ name: q.name, obj: o, mesh: { vp: me.vertProperties.slice(), tv: me.triVerts.slice(), np: me.numProp }, size: [bb.max.x - bb.min.x, bb.max.y - bb.min.y, bb.max.z - bb.min.z], vol: q.m.volume() / 1000 }); });
-      free(); addScrews();
+      free(); addScrews(); supM4();
       standP = []; if (S.hub) { const SP = standSolids(); const mk = (nm, m) => { if (!m || m.isEmpty()) return null; const me = m.getMesh(), o = new THREE.Mesh(meshToGeom(me), Model3D.housingMat()); standP.push({ name: nm, obj: o, mesh: { vp: me.vertProperties.slice(), tv: me.triVerts.slice(), np: me.numProp } }); return o; };
         const parts = { rotor: mk('Tête tournante (disque + noix)', SP.head), column: mk('Semelle articulée (trépied)', SP.sole), base: tripodObj() }; const bg = mk('Bague de serrage', SP.bague); free();
         if (parts.rotor) { const g0 = standGeo(), [ix, iy] = polar(PLG, IDX_R), X = g0.cx + ix, Y = g0.cy + iy, za = g0.za, zb = g0.zb;   /* doigt d'indexage à ressort M8 + écrou M8 prisonnier */
@@ -629,7 +633,7 @@
     o[kk] = val;
   }
   function onInput(e) {
-    const t = e.target, p = t.dataset.p;
+    const t = e.target, p = t.dataset.p; if (p || t.dataset.post !== undefined) m4On = false;
     if (t.dataset.post !== undefined) { S.posts[t.dataset.post] = t.checked; schedule(); return; }
     if (!p) return;
     if (t.type === 'checkbox') { setPath(p, t.checked); schedule(); return; }
@@ -1043,7 +1047,7 @@
     addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && (e.key === 'z' || e.key === 'y') && !/INPUT|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); onClick({ target: { closest: s => s === 'button' ? { dataset: { act: e.key === 'z' && !e.shiftKey ? 'undo' : 'redo' } } : null } }); } });
     status('Chargement du moteur 3D…', 'warn');
     let n = 0; while (!boardReady() && n++ < 200) await new Promise(r => setTimeout(r, 100));
-    await loadW();
+    await loadW(); await loadM4();
     if (fresh) { robeDesign(); capotDesign(); commit(); } else pushExtra();
     render(); await rebuild();
     Model3D.onBoard(() => { render(); schedule(150); });
@@ -1056,12 +1060,13 @@
     const PM = new THREE.MeshStandardMaterial({ color: 0xc3c7ce, roughness: 0.33, metalness: 0.6 }), panG = new THREE.CylinderGeometry(2.7, 2.75, 2.1, 28).rotateX(Math.PI / 2), capG = new THREE.CylinderGeometry(2.75, 2.75, 3.0, 28).rotateX(Math.PI / 2),
       crG = new THREE.BoxGeometry(3.0, 0.65, 0.5), hx6G = new THREE.CylinderGeometry(1.45, 1.45, 0.1, 6).rotateX(Math.PI / 2);
     /* vis : 'pan' = tête cylindrique cruciforme inox du coffret, 'cap' = DIN 912 six-pans creux noire */
-    const e = S.shell.e, put = (obj, X, Y, z, zEnd, kind = 'pan') => { const pan = kind === 'pan', HH = pan ? 2.1 : 3.0, MS = pan ? PM : VM, ad = (m, zz) => { m.position.set(X, Y, zz); m.userData.scr = zz; obj.add(m); return m; };
+    const c4G = new THREE.CylinderGeometry(3.5, 3.5, 4.0, 32).rotateX(Math.PI / 2), h4G = new THREE.CylinderGeometry(1.73, 1.73, 0.1, 6).rotateX(Math.PI / 2);
+    const e = S.shell.e, put = (obj, X, Y, z, zEnd, kind = 'pan') => { if (kind === 'm4') { const ad4 = (m, zz) => { m.position.set(X, Y, zz); m.userData.scr = zz; obj.add(m); }; ad4(new THREE.Mesh(c4G, VM), z + 2); ad4(new THREE.Mesh(h4G, HM), z + 4.02); ad4(new THREE.Mesh(threadGeo(4, 0.7, zEnd).rotateX(Math.PI / 2), VM), z - zEnd / 2); return; }  const pan = kind === 'pan', HH = pan ? 2.1 : 3.0, MS = pan ? PM : VM, ad = (m, zz) => { m.position.set(X, Y, zz); m.userData.scr = zz; obj.add(m); return m; };
       ad(new THREE.Mesh(pan ? panG : capG, MS), z + HH / 2);
       if (pan) { ad(new THREE.Mesh(crG, HM), z + HH + 0.01); const c2 = ad(new THREE.Mesh(crG, HM), z + HH + 0.01); c2.rotation.z = Math.PI / 2; } else ad(new THREE.Mesh(hx6G, HM), z + HH + 0.02);
       if (zEnd !== undefined) { const Lg = Math.max(4, Math.round(z - zEnd)); ad(new THREE.Mesh(threadGeo(3, 0.5, Lg).rotateX(Math.PI / 2), MS), z - Lg / 2); } };
     const robe = pieces.filter(p => /^Robe/.test(p.name)), cap = pieces.find(p => /^Capot/.test(p.name)), xs = S.split.on ? SX(S.split.x) : 1e9;
-    freeInserts().forEach(q => { if (q.used || !S.posts[q.i]) return; const t = topAt(q.X, q.Y, 'robe'); if (t === null || !robe.length) return; const o = robe.find(p => (q.X < xs) === /gauche|^Robe$/.test(p.name)) || robe[0]; put(o.obj, q.X, q.Y, t + e - 1.6, -5); });
+    freeInserts().forEach(q => { if (q.used || !S.posts[q.i]) return; const t = topAt(q.X, q.Y, 'robe'); if (t === null || !robe.length) return; const o = robe.find(p => (q.X < xs) === /gauche|^Robe$/.test(p.name)) || robe[0]; put(o.obj, q.X, q.Y, 4.1, 10, 'm4'); });
     if (cap && S.hub) { const h = S.hub, zr = h.Zt, st = new THREE.MeshStandardMaterial({ color: 0xc9ccd2, roughness: 0.3, metalness: 0.85 }), sl = new THREE.MeshStandardMaterial({ color: 0x111214, roughness: 0.6 });   /* roulement 61808-2RS */
       const ring = (r0, r1, z0, z1, m) => { const sh = new THREE.Shape(); sh.absarc(0, 0, r1, 0, Math.PI * 2, false); const hp2 = new THREE.Path(); hp2.absarc(0, 0, r0, 0, Math.PI * 2, true); sh.holes.push(hp2); const g = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: z1 - z0, bevelEnabled: false, curveSegments: 64 }), m); g.position.set(h.x, h.y, z0); g.userData.scr = z0; g.userData.lift = -38; cap.obj.add(g); };
       ring(BR.D1 / 2, BR.D / 2, zr, zr + BR.B, st); ring(BR.d / 2, BR.d1 / 2, zr, zr + BR.B, st); ring(BR.d1 / 2, BR.D1 / 2, zr + 0.4, zr + BR.B - 0.4, sl); }
@@ -1069,7 +1074,7 @@
       sh.moveTo(x0 + r, y0); sh.lineTo(x1 - r, y0); sh.quadraticCurveTo(x1, y0, x1, y0 + r); sh.lineTo(x1, y1 - r); sh.quadraticCurveTo(x1, y1, x1 - r, y1); sh.lineTo(x0 + r, y1); sh.quadraticCurveTo(x0, y1, x0, y1 - r); sh.lineTo(x0, y0 + r); sh.quadraticCurveTo(x0, y0, x0 + r, y0);
       const g = new THREE.ExtrudeGeometry(sh, { depth: V.z1 - V.z0, bevelEnabled: false }), m = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({ color: 0x030304, transparent: true, opacity: 0.22, roughness: 0.12, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.08, depthWrite: false }));   /* film LED : filtre contraste noir mat-brillant, sans flou */
       m.position.z = V.z0; m.userData.scr = V.z0; m.userData.lift = 0.001; m.userData.slide = 360; m.renderOrder = 5; cv.obj.add(m); }
-    if (cap) (S.cposts || []).forEach(q => { const t = topAt(q.x, q.y, 'capot'); if (t !== null) put(cap.obj, q.x, q.y, t + e - 1.6, -5, 'cap'); });
+    if (cap) (S.cposts || []).forEach(q => { const t = topAt(q.x, q.y, 'capot'); if (t !== null) put(cap.obj, q.x, q.y, 7.7, 12, 'm4'); });
     if (cap) (S.cscrews || []).forEach(q => { const X = SX(q[0]), Y = SY(q[1]), t = topAt(X, Y, 'capot'); if (t !== null) put(cap.obj, X, Y, t + e - 1.6, CB.top - 4.5, 'cap'); });
   }
   let EX = 0;
