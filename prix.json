@@ -1,0 +1,2601 @@
+{
+ "releve": "2026-12-26T20:50:18+00:00",
+ "usd_eur": 0.93502,
+ "echecs": [],
+ "pieces": [
+  {
+   "ref": "C238122",
+   "quantite": 7,
+   "valeur": "5001",
+   "reperes": [
+    "3V",
+    "5V_LED",
+    "5V_PROPRE",
+    "B_RESET",
+    "GND",
+    "VBUS",
+    "VBUS_BUCK"
+   ],
+   "modele": "5001",
+   "marque": "Keystone",
+   "type": "etendue",
+   "stock": 35977,
+   "precommande": 35332,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 2,
+   "paliers": [
+    [
+     1,
+     0.3209
+    ],
+    [
+     50,
+     0.2597
+    ],
+    [
+     150,
+     0.2334
+    ],
+    [
+     500,
+     0.2007
+    ],
+    [
+     2500,
+     0.186
+    ],
+    [
+     5000,
+     0.1773
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C2886886",
+   "quantite": 4,
+   "valeur": "TL3330AF260QG",
+   "reperes": [
+    "BOOT",
+    "DOWN",
+    "RESET",
+    "UP"
+   ],
+   "modele": "TL3330AF260QG",
+   "marque": "E-Switch",
+   "type": "etendue",
+   "stock": 20,
+   "precommande": -9,
+   "moq": 13,
+   "pertes": 0,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.9232
+    ],
+    [
+     10,
+     0.7516
+    ],
+    [
+     30,
+     0.6667
+    ],
+    [
+     100,
+     0.5801
+    ],
+    [
+     500,
+     0.5294
+    ],
+    [
+     1000,
+     0.5033
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C252946",
+   "quantite": 1,
+   "valeur": "4000Hz",
+   "reperes": [
+    "BUZZER1"
+   ],
+   "modele": "GPC1205YB-5V4000",
+   "marque": "INGHAi",
+   "type": "etendue",
+   "stock": 732,
+   "precommande": 724,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 2,
+   "paliers": [
+    [
+     1,
+     0.384
+    ],
+    [
+     50,
+     0.3023
+    ],
+    [
+     200,
+     0.2664
+    ],
+    [
+     500,
+     0.2223
+    ],
+    [
+     2000,
+     0.2026
+    ],
+    [
+     5000,
+     0.1912
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C388003",
+   "quantite": 2,
+   "valeur": "1uF",
+   "reperes": [
+    "C1",
+    "C37"
+   ],
+   "modele": "0603B105K500CT",
+   "marque": "Walsin Tech Corp",
+   "type": "etendue",
+   "stock": 25339,
+   "precommande": 25134,
+   "moq": 1,
+   "pertes": 8,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.021
+    ],
+    [
+     500,
+     0.0167
+    ],
+    [
+     1500,
+     0.0143
+    ],
+    [
+     4000,
+     0.0129
+    ],
+    [
+     24000,
+     0.0116
+    ],
+    [
+     48000,
+     0.011
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C14663",
+   "quantite": 13,
+   "valeur": "100nF",
+   "reperes": [
+    "C2",
+    "C3",
+    "C4",
+    "C8",
+    "C9",
+    "C12",
+    "C20",
+    "C23",
+    "C24",
+    "C28",
+    "C29",
+    "C36",
+    "C13"
+   ],
+   "modele": "CC0603KRX7R9BB104",
+   "marque": "YAGEO",
+   "type": "base",
+   "stock": 30307744,
+   "precommande": 12125506,
+   "moq": 1,
+   "pertes": 15,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0042
+    ],
+    [
+     1000,
+     0.0033
+    ],
+    [
+     4000,
+     0.0027
+    ],
+    [
+     8000,
+     0.0024
+    ],
+    [
+     48000,
+     0.0021
+    ],
+    [
+     100000,
+     0.002
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C48885730",
+   "quantite": 2,
+   "valeur": "22uF",
+   "reperes": [
+    "C5",
+    "C15"
+   ],
+   "modele": "TCC0805X5R226K160FT",
+   "marque": "CCTC",
+   "type": "etendue",
+   "stock": 17278,
+   "precommande": 17148,
+   "moq": 1,
+   "pertes": 4,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.0757
+    ],
+    [
+     50,
+     0.0598
+    ],
+    [
+     150,
+     0.052
+    ],
+    [
+     500,
+     0.0461
+    ],
+    [
+     3000,
+     0.0414
+    ],
+    [
+     6000,
+     0.0389
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C15849",
+   "quantite": 2,
+   "valeur": "1uF",
+   "reperes": [
+    "C6",
+    "C17"
+   ],
+   "modele": "CL10A105KB8NNNC",
+   "marque": "Samsung Electro-Mechanics",
+   "type": "base",
+   "stock": 11833054,
+   "precommande": 8582205,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0087
+    ],
+    [
+     500,
+     0.0067
+    ],
+    [
+     1500,
+     0.0058
+    ],
+    [
+     4000,
+     0.0051
+    ],
+    [
+     24000,
+     0.0048
+    ],
+    [
+     48000,
+     0.0046
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C303950",
+   "quantite": 2,
+   "valeur": "10uF 50V X7R 10%",
+   "reperes": [
+    "C7",
+    "C39"
+   ],
+   "modele": "1206B106K500NT",
+   "marque": "FH (Guangdong Fenghua Advanced Tech)",
+   "type": "etendue",
+   "stock": 28193,
+   "precommande": 12199,
+   "moq": 1,
+   "pertes": 4,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.2767
+    ],
+    [
+     50,
+     0.216
+    ],
+    [
+     150,
+     0.1863
+    ],
+    [
+     500,
+     0.1598
+    ],
+    [
+     2000,
+     0.1348
+    ],
+    [
+     4000,
+     0.1304
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C57112",
+   "quantite": 1,
+   "valeur": "10nF 50V X7R 10%",
+   "reperes": [
+    "C10"
+   ],
+   "modele": "0603B103K500NT",
+   "marque": "FH (Guangdong Fenghua Advanced Tech)",
+   "type": "base",
+   "stock": 6932024,
+   "precommande": 5423969,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0046
+    ],
+    [
+     1000,
+     0.0037
+    ],
+    [
+     4000,
+     0.0032
+    ],
+    [
+     8000,
+     0.0029
+    ],
+    [
+     48000,
+     0.0027
+    ],
+    [
+     48200,
+     0.0027
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C3834925",
+   "quantite": 2,
+   "valeur": "100nF",
+   "reperes": [
+    "C11",
+    "C16"
+   ],
+   "modele": "VJ0603Y104JXQCW1BC",
+   "marque": "Vishay Intertech",
+   "type": "etendue",
+   "stock": 2821,
+   "precommande": 2779,
+   "moq": 1,
+   "pertes": 4,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.1147
+    ],
+    [
+     50,
+     0.0897
+    ],
+    [
+     150,
+     0.0773
+    ],
+    [
+     500,
+     0.068
+    ],
+    [
+     2500,
+     0.0605
+    ],
+    [
+     4000,
+     0.0567
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C123512",
+   "quantite": 1,
+   "valeur": "47nF",
+   "reperes": [
+    "C14"
+   ],
+   "modele": "0603B473K500CT",
+   "marque": "Walsin Tech Corp",
+   "type": "etendue",
+   "stock": 26357,
+   "precommande": 26297,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0058
+    ],
+    [
+     1000,
+     0.0046
+    ],
+    [
+     4000,
+     0.004
+    ],
+    [
+     8000,
+     0.0036
+    ],
+    [
+     48000,
+     0.0032
+    ],
+    [
+     100000,
+     0.003
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C970682",
+   "quantite": 1,
+   "valeur": "100uF",
+   "reperes": [
+    "C19"
+   ],
+   "modele": "RVT0J101M0605 100UF 6.3V",
+   "marque": "DMBJ",
+   "type": "etendue",
+   "stock": 3192,
+   "precommande": 2949,
+   "moq": 1,
+   "pertes": 1,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.0327
+    ],
+    [
+     200,
+     0.0262
+    ],
+    [
+     1000,
+     0.02
+    ],
+    [
+     2000,
+     0.0179
+    ],
+    [
+     10000,
+     0.0159
+    ],
+    [
+     20000,
+     0.0149
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C380347",
+   "quantite": 1,
+   "valeur": "10uF",
+   "reperes": [
+    "C21"
+   ],
+   "modele": "TCC0805X7R106K160FT",
+   "marque": "CCTC",
+   "type": "etendue",
+   "stock": 428234,
+   "precommande": 389231,
+   "moq": 1,
+   "pertes": 8,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0308
+    ],
+    [
+     200,
+     0.0234
+    ],
+    [
+     600,
+     0.0201
+    ],
+    [
+     3000,
+     0.0177
+    ],
+    [
+     9000,
+     0.0167
+    ],
+    [
+     21000,
+     0.0161
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C337485",
+   "quantite": 2,
+   "valeur": "10uF",
+   "reperes": [
+    "C25",
+    "C27"
+   ],
+   "modele": "UMK325AB7106KM-P",
+   "marque": "Taiyo Yuden",
+   "type": "etendue",
+   "stock": 34793,
+   "precommande": 30726,
+   "moq": 1,
+   "pertes": 2,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.3201
+    ],
+    [
+     50,
+     0.2461
+    ],
+    [
+     150,
+     0.2144
+    ],
+    [
+     1000,
+     0.1394
+    ],
+    [
+     2000,
+     0.1218
+    ],
+    [
+     5000,
+     0.1112
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C6600149",
+   "quantite": 1,
+   "valeur": "2.2uF",
+   "reperes": [
+    "C30"
+   ],
+   "modele": "MSASE168BB7225KTNA01",
+   "marque": "Taiyo Yuden",
+   "type": "etendue",
+   "stock": 3457,
+   "precommande": 3381,
+   "moq": 1,
+   "pertes": 6,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.038
+    ],
+    [
+     100,
+     0.0298
+    ],
+    [
+     300,
+     0.0257
+    ],
+    [
+     1000,
+     0.0226
+    ],
+    [
+     4000,
+     0.0201
+    ],
+    [
+     8000,
+     0.0188
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C472858",
+   "quantite": 5,
+   "valeur": "22uF",
+   "reperes": [
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35"
+   ],
+   "modele": "CL32B226KOJVPNE",
+   "marque": "Samsung Electro-Mechanics",
+   "type": "etendue",
+   "stock": 38568,
+   "precommande": 38536,
+   "moq": 1,
+   "pertes": 2,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.3664
+    ],
+    [
+     10,
+     0.2873
+    ],
+    [
+     30,
+     0.2535
+    ],
+    [
+     100,
+     0.2111
+    ],
+    [
+     500,
+     0.1924
+    ],
+    [
+     1000,
+     0.1691
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C2685064",
+   "quantite": 1,
+   "valeur": "BH-00098",
+   "reperes": [
+    "CN1"
+   ],
+   "modele": "BH-00098",
+   "marque": "Liansheng",
+   "type": "etendue",
+   "stock": 17457,
+   "precommande": 17099,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     0.1848
+    ],
+    [
+     50,
+     0.1453
+    ],
+    [
+     200,
+     0.129
+    ],
+    [
+     400,
+     0.1079
+    ],
+    [
+     2400,
+     0.0986
+    ],
+    [
+     5000,
+     0.0929
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C295747",
+   "quantite": 1,
+   "valeur": "S2B-PH-SM4-TB(LF)(SN)",
+   "reperes": [
+    "CN2"
+   ],
+   "modele": "S2B-PH-SM4-TB(LF)(SN)",
+   "marque": "JST",
+   "type": "etendue",
+   "stock": 0,
+   "precommande": -1382,
+   "moq": 56,
+   "pertes": 0,
+   "mini_pose": 2,
+   "paliers": [
+    [
+     1,
+     0.2031
+    ],
+    [
+     30,
+     0.162
+    ],
+    [
+     90,
+     0.1417
+    ],
+    [
+     600,
+     0.1239
+    ],
+    [
+     1200,
+     0.1188
+    ],
+    [
+     3000,
+     0.1159
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C523793",
+   "quantite": 1,
+   "valeur": "TVS2200DRVR",
+   "reperes": [
+    "D1"
+   ],
+   "modele": "TVS2200DRVR",
+   "marque": "Texas Instruments",
+   "type": "etendue",
+   "stock": 479,
+   "precommande": 9,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     1.8855
+    ],
+    [
+     10,
+     1.6078
+    ],
+    [
+     30,
+     1.4329
+    ],
+    [
+     100,
+     1.2549
+    ],
+    [
+     500,
+     1.0147
+    ],
+    [
+     1000,
+     0.9787
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C97502",
+   "quantite": 1,
+   "valeur": "TPD2EUSB30DRTR",
+   "reperes": [
+    "D2"
+   ],
+   "modele": "TPD2EUSB30DRTR",
+   "marque": "Texas Instruments",
+   "type": "etendue",
+   "stock": 11887,
+   "precommande": 1854,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.683
+    ],
+    [
+     10,
+     0.5392
+    ],
+    [
+     30,
+     0.4771
+    ],
+    [
+     100,
+     0.3987
+    ],
+    [
+     500,
+     0.3644
+    ],
+    [
+     1000,
+     0.3432
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C2913202",
+   "quantite": 1,
+   "valeur": "ESP32-S3-WROOM-1(N16R8)",
+   "reperes": [
+    "ESP32"
+   ],
+   "modele": "ESP32-S3-WROOM-1-N16R8",
+   "marque": "Espressif Systems",
+   "type": "etendue",
+   "stock": 27892,
+   "precommande": 4848,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     5.4376
+    ],
+    [
+     10,
+     4.7709
+    ],
+    [
+     30,
+     4.2497
+    ],
+    [
+     100,
+     3.7939
+    ],
+    [
+     650,
+     3.6305
+    ],
+    [
+     1300,
+     3.5619
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C136390",
+   "quantite": 1,
+   "valeur": "JFC2410-1800TS",
+   "reperes": [
+    "F1"
+   ],
+   "modele": "JFC2410-1800TS",
+   "marque": "Shenzhen JDT Fuse",
+   "type": "etendue",
+   "stock": 34104,
+   "precommande": 33782,
+   "moq": 1,
+   "pertes": 4,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.0786
+    ],
+    [
+     100,
+     0.063
+    ],
+    [
+     300,
+     0.0551
+    ],
+    [
+     1500,
+     0.0461
+    ],
+    [
+     4500,
+     0.0414
+    ],
+    [
+     10500,
+     0.0391
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C55125530",
+   "quantite": 1,
+   "valeur": "1.5uH",
+   "reperes": [
+    "L1"
+   ],
+   "modele": "HCMA-0640-1R5-M",
+   "marque": "YOUCHI",
+   "type": "etendue",
+   "stock": 10055,
+   "precommande": 10053,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 2,
+   "paliers": [
+    [
+     1,
+     0.0888
+    ],
+    [
+     50,
+     0.0706
+    ],
+    [
+     150,
+     0.0616
+    ],
+    [
+     1000,
+     0.0549
+    ],
+    [
+     2000,
+     0.0496
+    ],
+    [
+     5000,
+     0.0468
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C167962",
+   "quantite": 1,
+   "valeur": "3.9uH",
+   "reperes": [
+    "L2"
+   ],
+   "modele": "FNR5040S3R9NT",
+   "marque": "cjiang (Changjiang Microelectronics Tech)",
+   "type": "etendue",
+   "stock": 3836,
+   "precommande": 3591,
+   "moq": 1,
+   "pertes": 4,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.0634
+    ],
+    [
+     100,
+     0.0509
+    ],
+    [
+     300,
+     0.0447
+    ],
+    [
+     1500,
+     0.0375
+    ],
+    [
+     4500,
+     0.0337
+    ],
+    [
+     10500,
+     0.0317
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C10702",
+   "quantite": 1,
+   "valeur": "FJ3361AH",
+   "reperes": [
+    "LED1"
+   ],
+   "modele": "FJ3361AH",
+   "marque": "Shenzhen Zhihao Elec",
+   "type": "etendue",
+   "stock": 4510,
+   "precommande": 4471,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 2,
+   "paliers": [
+    [
+     1,
+     0.5131
+    ],
+    [
+     10,
+     0.3987
+    ],
+    [
+     30,
+     0.3497
+    ],
+    [
+     100,
+     0.2876
+    ],
+    [
+     500,
+     0.2598
+    ],
+    [
+     1000,
+     0.2435
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C273611",
+   "quantite": 1,
+   "valeur": "TJ-S1615SW6TGLCCSRGB-A5",
+   "reperes": [
+    "LED2"
+   ],
+   "modele": "TJ-S1615SW6TGLCCSRGB-A5",
+   "marque": "TOGIALED",
+   "type": "etendue",
+   "stock": 10101,
+   "precommande": 8725,
+   "moq": 1,
+   "pertes": 2,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.1079
+    ],
+    [
+     50,
+     0.0881
+    ],
+    [
+     150,
+     0.0783
+    ],
+    [
+     500,
+     0.0708
+    ],
+    [
+     2500,
+     0.0564
+    ],
+    [
+     4000,
+     0.0535
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C2297",
+   "quantite": 5,
+   "valeur": "0805G (Green)",
+   "reperes": [
+    "LED3",
+    "LED4",
+    "LED5",
+    "LED6",
+    "LED7"
+   ],
+   "modele": "KT-0805G",
+   "marque": "Hubei KENTO Elec",
+   "type": "base",
+   "stock": 3077524,
+   "precommande": 2849141,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0164
+    ],
+    [
+     500,
+     0.0127
+    ],
+    [
+     3000,
+     0.0101
+    ],
+    [
+     6000,
+     0.0089
+    ],
+    [
+     24000,
+     0.0084
+    ],
+    [
+     51000,
+     0.0081
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C551411",
+   "quantite": 1,
+   "valeur": "2N7002/HAMR",
+   "reperes": [
+    "Q1"
+   ],
+   "modele": "2N7002/HAMR",
+   "marque": "Nexperia",
+   "type": "etendue",
+   "stock": 9714,
+   "precommande": 9701,
+   "moq": 1,
+   "pertes": 4,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.0262
+    ],
+    [
+     200,
+     0.0203
+    ],
+    [
+     600,
+     0.017
+    ],
+    [
+     3000,
+     0.0151
+    ],
+    [
+     9000,
+     0.0134
+    ],
+    [
+     21000,
+     0.0125
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C2907034",
+   "quantite": 2,
+   "valeur": "4.7kΩ",
+   "reperes": [
+    "R1",
+    "R9"
+   ],
+   "modele": "FRC0603F4701TS",
+   "marque": "FOJAN",
+   "type": "etendue",
+   "stock": 2901520,
+   "precommande": 2615577,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0013
+    ],
+    [
+     1000,
+     0.001
+    ],
+    [
+     5000,
+     0.0009
+    ],
+    [
+     10000,
+     0.0007
+    ],
+    [
+     50000,
+     0.0006
+    ],
+    [
+     50200,
+     0.0006
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C2999509",
+   "quantite": 1,
+   "valeur": "22.6kΩ",
+   "reperes": [
+    "R2"
+   ],
+   "modele": "FRC0603F2262TS",
+   "marque": "FOJAN",
+   "type": "etendue",
+   "stock": 36372,
+   "precommande": 30632,
+   "moq": 1,
+   "pertes": 6,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0015
+    ],
+    [
+     1000,
+     0.0012
+    ],
+    [
+     5000,
+     0.001
+    ],
+    [
+     10000,
+     0.0009
+    ],
+    [
+     50000,
+     0.0008
+    ],
+    [
+     50200,
+     0.0008
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C855559",
+   "quantite": 1,
+   "valeur": "100kΩ",
+   "reperes": [
+    "R3"
+   ],
+   "modele": "AT0603BRD07100KL",
+   "marque": "YAGEO",
+   "type": "etendue",
+   "stock": 1878,
+   "precommande": 1788,
+   "moq": 1,
+   "pertes": 4,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.0899
+    ],
+    [
+     100,
+     0.0768
+    ],
+    [
+     300,
+     0.0701
+    ],
+    [
+     1000,
+     0.0652
+    ],
+    [
+     5000,
+     0.0613
+    ],
+    [
+     10000,
+     0.0594
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C21190",
+   "quantite": 5,
+   "valeur": "1kΩ",
+   "reperes": [
+    "R4",
+    "R5",
+    "R40",
+    "R45",
+    "R47"
+   ],
+   "modele": "0603WAF1001T5E",
+   "marque": "UNI-ROYAL(Uniroyal Elec)",
+   "type": "base",
+   "stock": 30835828,
+   "precommande": 24339112,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0015
+    ],
+    [
+     1000,
+     0.0012
+    ],
+    [
+     5000,
+     0.001
+    ],
+    [
+     10000,
+     0.0008
+    ],
+    [
+     50000,
+     0.0007
+    ],
+    [
+     50200,
+     0.0007
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C23179",
+   "quantite": 2,
+   "valeur": "470Ω",
+   "reperes": [
+    "R6",
+    "R43"
+   ],
+   "modele": "0603WAF4700T5E",
+   "marque": "UNI-ROYAL(Uniroyal Elec)",
+   "type": "base",
+   "stock": 4297391,
+   "precommande": 3580035,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0018
+    ],
+    [
+     1000,
+     0.0014
+    ],
+    [
+     5000,
+     0.0012
+    ],
+    [
+     10000,
+     0.001
+    ],
+    [
+     50000,
+     0.0009
+    ],
+    [
+     50200,
+     0.0009
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C188363",
+   "quantite": 3,
+   "valeur": "10kΩ",
+   "reperes": [
+    "R8",
+    "R13",
+    "R44"
+   ],
+   "modele": "TR0603B10K0P0525Z",
+   "marque": "Ever Ohms Tech",
+   "type": "etendue",
+   "stock": 14268,
+   "precommande": 12593,
+   "moq": 1,
+   "pertes": 8,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.0291
+    ],
+    [
+     200,
+     0.0231
+    ],
+    [
+     600,
+     0.0197
+    ],
+    [
+     5000,
+     0.0175
+    ],
+    [
+     10000,
+     0.0157
+    ],
+    [
+     20000,
+     0.0148
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C25804",
+   "quantite": 3,
+   "valeur": "10kΩ 1% 0.1W",
+   "reperes": [
+    "R10",
+    "R46",
+    "R38"
+   ],
+   "modele": "0603WAF1002T5E",
+   "marque": "UNI-ROYAL(Uniroyal Elec)",
+   "type": "base",
+   "stock": 53757155,
+   "precommande": 43148926,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0014
+    ],
+    [
+     1000,
+     0.0011
+    ],
+    [
+     5000,
+     0.0009
+    ],
+    [
+     10000,
+     0.0008
+    ],
+    [
+     50000,
+     0.0008
+    ],
+    [
+     50200,
+     0.0008
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C108661",
+   "quantite": 14,
+   "valeur": "33Ω",
+   "reperes": [
+    "R11",
+    "R15",
+    "R16",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R25",
+    "R26",
+    "R27",
+    "R28",
+    "R29"
+   ],
+   "modele": "RC0603FR-0733RL",
+   "marque": "YAGEO",
+   "type": "etendue",
+   "stock": 2248851,
+   "precommande": 2172905,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0018
+    ],
+    [
+     1000,
+     0.0014
+    ],
+    [
+     5000,
+     0.0012
+    ],
+    [
+     10000,
+     0.0011
+    ],
+    [
+     50000,
+     0.0009
+    ],
+    [
+     50200,
+     0.0009
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C107701",
+   "quantite": 2,
+   "valeur": "22Ω",
+   "reperes": [
+    "R12",
+    "R14"
+   ],
+   "modele": "RC0603FR-0722RL",
+   "marque": "YAGEO",
+   "type": "etendue",
+   "stock": 806176,
+   "precommande": 724504,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0026
+    ],
+    [
+     1000,
+     0.002
+    ],
+    [
+     5000,
+     0.0017
+    ],
+    [
+     10000,
+     0.0016
+    ],
+    [
+     50000,
+     0.0014
+    ],
+    [
+     50200,
+     0.0014
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C14675",
+   "quantite": 3,
+   "valeur": "100kΩ",
+   "reperes": [
+    "R17",
+    "R34",
+    "R42"
+   ],
+   "modele": "RC0603FR-07100KL",
+   "marque": "YAGEO",
+   "type": "etendue",
+   "stock": 9390529,
+   "precommande": 8912636,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0018
+    ],
+    [
+     1000,
+     0.0013
+    ],
+    [
+     5000,
+     0.0011
+    ],
+    [
+     10000,
+     0.0009
+    ],
+    [
+     50000,
+     0.0008
+    ],
+    [
+     50200,
+     0.0008
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C861119",
+   "quantite": 1,
+   "valeur": "13.7kΩ",
+   "reperes": [
+    "R24"
+   ],
+   "modele": "RT0603BRD0713K7L",
+   "marque": "YAGEO",
+   "type": "etendue",
+   "stock": 2624,
+   "precommande": 2505,
+   "moq": 1,
+   "pertes": 8,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0324
+    ],
+    [
+     200,
+     0.026
+    ],
+    [
+     600,
+     0.0223
+    ],
+    [
+     5000,
+     0.0197
+    ],
+    [
+     10000,
+     0.0177
+    ],
+    [
+     20000,
+     0.0167
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C114556",
+   "quantite": 1,
+   "valeur": "12kΩ",
+   "reperes": [
+    "R30"
+   ],
+   "modele": "RC0805FR-0712KL",
+   "marque": "YAGEO",
+   "type": "etendue",
+   "stock": 165398,
+   "precommande": 159072,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0046
+    ],
+    [
+     1000,
+     0.0036
+    ],
+    [
+     5000,
+     0.003
+    ],
+    [
+     10000,
+     0.0028
+    ],
+    [
+     50000,
+     0.0025
+    ],
+    [
+     50200,
+     0.0025
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C114660",
+   "quantite": 1,
+   "valeur": "150kΩ",
+   "reperes": [
+    "R31"
+   ],
+   "modele": "RC0603FR-07150KL",
+   "marque": "YAGEO",
+   "type": "etendue",
+   "stock": 928663,
+   "precommande": 912723,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.002
+    ],
+    [
+     1000,
+     0.0015
+    ],
+    [
+     5000,
+     0.0012
+    ],
+    [
+     10000,
+     0.0011
+    ],
+    [
+     50000,
+     0.0009
+    ],
+    [
+     50200,
+     0.0009
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C138286",
+   "quantite": 1,
+   "valeur": "10Ω",
+   "reperes": [
+    "R33"
+   ],
+   "modele": "AC0603FR-0710RL",
+   "marque": "YAGEO",
+   "type": "etendue",
+   "stock": 329685,
+   "precommande": 317047,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.007
+    ],
+    [
+     1000,
+     0.0055
+    ],
+    [
+     5000,
+     0.0047
+    ],
+    [
+     10000,
+     0.0042
+    ],
+    [
+     50000,
+     0.0038
+    ],
+    [
+     100000,
+     0.0036
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C23138",
+   "quantite": 1,
+   "valeur": "330Ω",
+   "reperes": [
+    "R35"
+   ],
+   "modele": "0603WAF3300T5E",
+   "marque": "UNI-ROYAL(Uniroyal Elec)",
+   "type": "base",
+   "stock": 3618624,
+   "precommande": 2985552,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0014
+    ],
+    [
+     1000,
+     0.0011
+    ],
+    [
+     5000,
+     0.0009
+    ],
+    [
+     10000,
+     0.0008
+    ],
+    [
+     50000,
+     0.0007
+    ],
+    [
+     50200,
+     0.0007
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C22808",
+   "quantite": 2,
+   "valeur": "150Ω",
+   "reperes": [
+    "R36",
+    "R37"
+   ],
+   "modele": "0603WAF1500T5E",
+   "marque": "UNI-ROYAL(Uniroyal Elec)",
+   "type": "base",
+   "stock": 1129738,
+   "precommande": 966557,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0014
+    ],
+    [
+     1000,
+     0.0011
+    ],
+    [
+     5000,
+     0.0009
+    ],
+    [
+     10000,
+     0.0008
+    ],
+    [
+     50000,
+     0.0007
+    ],
+    [
+     50200,
+     0.0007
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C4190",
+   "quantite": 2,
+   "valeur": "2.2kΩ",
+   "reperes": [
+    "R39",
+    "R41"
+   ],
+   "modele": "0603WAF2201T5E",
+   "marque": "UNI-ROYAL(Uniroyal Elec)",
+   "type": "base",
+   "stock": 4044101,
+   "precommande": 3386035,
+   "moq": 1,
+   "pertes": 10,
+   "mini_pose": 20,
+   "paliers": [
+    [
+     1,
+     0.0015
+    ],
+    [
+     1000,
+     0.0011
+    ],
+    [
+     5000,
+     0.001
+    ],
+    [
+     10000,
+     0.0009
+    ],
+    [
+     50000,
+     0.0008
+    ],
+    [
+     50200,
+     0.0008
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C18197523",
+   "quantite": 1,
+   "valeur": "MX26631DL",
+   "reperes": [
+    "U1"
+   ],
+   "modele": "MX26631DL",
+   "marque": "Wuxi Maxinmicro",
+   "type": "etendue",
+   "stock": 22566,
+   "precommande": 22470,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     0.7386
+    ],
+    [
+     10,
+     0.598
+    ],
+    [
+     30,
+     0.5294
+    ],
+    [
+     100,
+     0.4592
+    ],
+    [
+     500,
+     0.4167
+    ],
+    [
+     1000,
+     0.3954
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C5656610",
+   "quantite": 1,
+   "valeur": "ICS-43434_C5656610",
+   "reperes": [
+    "U2"
+   ],
+   "modele": "ICS-43434",
+   "marque": "TDK InvenSense",
+   "type": "etendue",
+   "stock": 3067,
+   "precommande": 2738,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     4.2432
+    ],
+    [
+     10,
+     3.6697
+    ],
+    [
+     30,
+     3.3789
+    ],
+    [
+     100,
+     2.9868
+    ],
+    [
+     500,
+     2.8462
+    ],
+    [
+     1000,
+     2.7874
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C2916365",
+   "quantite": 2,
+   "valeur": "SMTSO3025CTJ",
+   "reperes": [
+    "U5",
+    "U12"
+   ],
+   "modele": "SMTSO3025CTJ",
+   "marque": "Sinhoo",
+   "type": "etendue",
+   "stock": 9495,
+   "precommande": 8646,
+   "moq": 1,
+   "pertes": 4,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.0731
+    ],
+    [
+     50,
+     0.0685
+    ],
+    [
+     1000,
+     0.0571
+    ],
+    [
+     5000,
+     0.0548
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C2836813",
+   "quantite": 1,
+   "valeur": "BMI270",
+   "reperes": [
+    "U6"
+   ],
+   "modele": "BMI270",
+   "marque": "Bosch Sensortec",
+   "type": "etendue",
+   "stock": 5633,
+   "precommande": 4943,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     2.245
+    ],
+    [
+     10,
+     2.026
+    ],
+    [
+     30,
+     1.8725
+    ],
+    [
+     100,
+     1.1862
+    ],
+    [
+     500,
+     1.1225
+    ],
+    [
+     1000,
+     1.0947
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C189896",
+   "quantite": 1,
+   "valeur": "SM05B-GHS-TB(LF)(SN)",
+   "reperes": [
+    "U8"
+   ],
+   "modele": "SM05B-GHS-TB(LF)(SN)",
+   "marque": "JST",
+   "type": "etendue",
+   "stock": 9872,
+   "precommande": 9091,
+   "moq": 1,
+   "pertes": 2,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.236
+    ],
+    [
+     50,
+     0.1907
+    ],
+    [
+     150,
+     0.1714
+    ],
+    [
+     500,
+     0.1473
+    ],
+    [
+     2500,
+     0.1365
+    ],
+    [
+     5000,
+     0.1299
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C10910",
+   "quantite": 2,
+   "valeur": "SN74AHCT245PWR",
+   "reperes": [
+    "U9",
+    "U10"
+   ],
+   "modele": "SN74AHCT245PWR",
+   "marque": "Texas Instruments",
+   "type": "etendue",
+   "stock": 882,
+   "precommande": 199,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     0.5686
+    ],
+    [
+     10,
+     0.4526
+    ],
+    [
+     30,
+     0.3954
+    ],
+    [
+     100,
+     0.3383
+    ],
+    [
+     500,
+     0.3023
+    ],
+    [
+     1000,
+     0.286
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C89818",
+   "quantite": 1,
+   "valeur": "CH455G",
+   "reperes": [
+    "U11"
+   ],
+   "modele": "CH455G",
+   "marque": "WCH(Jiangsu Qin Heng)",
+   "type": "etendue",
+   "stock": 18322,
+   "precommande": 18121,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     0.1489
+    ],
+    [
+     50,
+     0.1174
+    ],
+    [
+     150,
+     0.1036
+    ],
+    [
+     500,
+     0.0933
+    ],
+    [
+     2500,
+     0.0852
+    ],
+    [
+     5000,
+     0.0809
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C17179529",
+   "quantite": 1,
+   "valeur": "SS-12D11-G060",
+   "reperes": [
+    "U14"
+   ],
+   "modele": "SS-12D11-G060",
+   "marque": "G-Switch",
+   "type": "etendue",
+   "stock": 199,
+   "precommande": 197,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 2,
+   "paliers": [
+    [
+     1,
+     0.3451
+    ],
+    [
+     50,
+     0.2709
+    ],
+    [
+     250,
+     0.2392
+    ],
+    [
+     500,
+     0.1995
+    ],
+    [
+     2500,
+     0.1819
+    ],
+    [
+     5000,
+     0.1714
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C970713",
+   "quantite": 1,
+   "valeur": "1000uF",
+   "reperes": [
+    "U15"
+   ],
+   "modele": "RVT1A102M1010 1000UF 10V",
+   "marque": "DMBJ",
+   "type": "etendue",
+   "stock": 35,
+   "precommande": 29,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     0.1244
+    ],
+    [
+     50,
+     0.0992
+    ],
+    [
+     150,
+     0.0868
+    ],
+    [
+     500,
+     0.0773
+    ],
+    [
+     2500,
+     0.0698
+    ],
+    [
+     5000,
+     0.0661
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C780769",
+   "quantite": 1,
+   "valeur": "AP63203WU-7",
+   "reperes": [
+    "U16"
+   ],
+   "modele": "AP63203WU-7",
+   "marque": "Diodes Incorporated",
+   "type": "etendue",
+   "stock": 1713,
+   "precommande": 802,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     1.4411
+    ],
+    [
+     10,
+     1.2973
+    ],
+    [
+     30,
+     1.1617
+    ],
+    [
+     100,
+     1.0604
+    ],
+    [
+     500,
+     0.982
+    ],
+    [
+     1000,
+     0.9608
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C7471904",
+   "quantite": 1,
+   "valeur": "HUSB238_002DD",
+   "reperes": [
+    "U17"
+   ],
+   "modele": "HUSB238_002DD",
+   "marque": "Hynetek",
+   "type": "etendue",
+   "stock": 14212,
+   "precommande": 13905,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 2,
+   "paliers": [
+    [
+     1,
+     0.5866
+    ],
+    [
+     10,
+     0.469
+    ],
+    [
+     30,
+     0.4085
+    ],
+    [
+     100,
+     0.3497
+    ],
+    [
+     500,
+     0.3039
+    ],
+    [
+     1000,
+     0.286
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C207642",
+   "quantite": 1,
+   "valeur": "SY8368AQQC",
+   "reperes": [
+    "U19"
+   ],
+   "modele": "SY8368AQQC",
+   "marque": "Silergy Corp",
+   "type": "etendue",
+   "stock": 8208,
+   "precommande": 7982,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     0.6405
+    ],
+    [
+     10,
+     0.5131
+    ],
+    [
+     30,
+     0.451
+    ],
+    [
+     100,
+     0.3873
+    ],
+    [
+     500,
+     0.3497
+    ],
+    [
+     1000,
+     0.3301
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C962990",
+   "quantite": 1,
+   "valeur": "TPS22990DMLR",
+   "reperes": [
+    "U20"
+   ],
+   "modele": "TPS22990DMLR",
+   "marque": "Texas Instruments",
+   "type": "etendue",
+   "stock": 500,
+   "precommande": 359,
+   "moq": 1,
+   "pertes": 0,
+   "mini_pose": 5,
+   "paliers": [
+    [
+     1,
+     2.1894
+    ],
+    [
+     10,
+     1.9574
+    ],
+    [
+     30,
+     1.83
+    ],
+    [
+     100,
+     1.6862
+    ],
+    [
+     500,
+     1.5065
+    ],
+    [
+     1000,
+     1.4787
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  },
+  {
+   "ref": "C5184243",
+   "quantite": 1,
+   "valeur": "USB4105-GF-A-120",
+   "reperes": [
+    "USB1"
+   ],
+   "modele": "USB4105-GF-A-120",
+   "marque": "Global Connector Technology",
+   "type": "etendue",
+   "stock": 2868,
+   "precommande": -911,
+   "moq": 9,
+   "pertes": 0,
+   "mini_pose": 0,
+   "paliers": [
+    [
+     1,
+     1.067
+    ],
+    [
+     10,
+     0.8709
+    ],
+    [
+     30,
+     0.7729
+    ],
+    [
+     100,
+     0.6765
+    ],
+    [
+     500,
+     0.6765
+    ],
+    [
+     1000,
+     0.6765
+    ]
+   ],
+   "releve": "2026-12-26T20:50:18+00:00"
+  }
+ ]
+}
